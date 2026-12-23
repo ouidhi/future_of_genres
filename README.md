@@ -245,5 +245,5 @@ This isn’t just data. It’s a mirror of culture, of what moves us, what fades
 
 ## Contact ⋆˙⟡
 
-🔗 [LinkedIn](https://www.linkedin.com/in/vidhi-parmar1/) | [Email](vidhi30th@gmail.com) | [Website](https://vidhi-parmar.vercel.app)
+🔗 [LinkedIn](https://www.linkedin.com/in/vidhi-parmar1/) | [Email](mailto:vidhi30th@gmail.com) | [Website](https://vidhi-parmar.vercel.app)
 
